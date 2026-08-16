@@ -1,0 +1,45 @@
+{
+  "type": "Compass Connections",
+  "version": {
+    "$numberInt": "1"
+  },
+  "connections": [
+    {
+      "id": "65db5595-32e6-4200-aba1-d13f15cb499f",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1763647230413"
+        }
+      },
+      "favorite": {
+        "name": "adminTotal.belu17"
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb://localhost:27017/",
+        "oidc": {
+          "serializedState": "eyJvaWRjUGx1Z2luU3RhdGVWZXJzaW9uIjoxLCJzdGF0ZSI6W119"
+        }
+      }
+    },
+    {
+      "id": "ae446156-2049-4e69-8594-66f1d5867493",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1764854498980"
+        }
+      },
+      "favorite": {
+        "name": "proyectoBD",
+        "color": "color5"
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb://admin:123@localhost:27017/?authSource=admin",
+        "oidc": {
+          "serializedState": "eyJvaWRjUGx1Z2luU3RhdGVWZXJzaW9uIjoxLCJzdGF0ZSI6W119"
+        }
+      }
+    }
+  ]
+}
